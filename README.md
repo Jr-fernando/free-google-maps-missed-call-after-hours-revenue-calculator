@@ -1,2 +1,5 @@
-# free-google-maps-missed-call-after-hours-revenue-calculator
-Free Local Business After-Hours &amp; Google Maps Missed-Revenue ROI Calculator (@PromoBlastAdsBot)
+# Free Local Business After-Hours & Google Maps Missed-Revenue ROI Calculator (@PromoBlastAdsBot)
+
+- 🌐 **Live Tool:** https://jr-fernando.github.io/free-google-maps-missed-call-after-hours-revenue-calculator/
+- 📊 **Compare All 21 AI Telegram Bots:** https://jr-fernando.github.io/viral-ai-tiktok-hub/comparativo-21-bots-ia-telegram-precos-pix-usd-eur-mxn-2027.html
+- 🎯 **15s AI Bot Matcher Quiz:** https://jr-fernando.github.io/viral-ai-tiktok-hub/quiz-qual-bot-ideal-2027.html
